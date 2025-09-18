@@ -1,0 +1,12 @@
+a=int(input('請輸入第一個數字'))
+b=int(input('請輸入第二個數字'))
+add=a+b
+sub=a-b
+mul=a*b
+div=a/b
+print('加法',add,'減法',sub,'乘法',mul,'除法',div)
+fir=int(input('請輸入第一個數字'))
+sec=int(input('請輸入第二個數字'))
+thr=int(input('請輸入第三個數字'))
+avg=(fir+sec+thr)/3
+print('三數平均值為',avg)
